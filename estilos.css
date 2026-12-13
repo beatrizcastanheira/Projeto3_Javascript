@@ -1,0 +1,78 @@
+
+/* Estilo geral da página */
+body {
+    background-color: #17172b;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 40px 15px;
+}
+
+/* Caixa principal do jogo */
+.container {
+    background-color: #262642;
+    width: 90%;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+/* Título */
+h1 {
+    color: #bba5ff;
+    font-size: 32px;
+}
+
+/* Instruções */
+.instrucoes {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Campo para escrever o número */
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Botões */
+button {
+    background-color: #9272e9;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efeito quando o rato passa por cima do botão */
+button:hover {
+    background-color: #7251c9;
+}
+
+/* Mensagem do jogo */
+#mensagem {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Contador de tentativas */
+#tentativas {
+    color: #c9c4e8;
+}
+
+/* Botão de reiniciar */
+#botaoReiniciar {
+    background-color: #4c9b82;
+}

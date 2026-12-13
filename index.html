@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+ 
+    <title>Adivinha o Numero!</title>
+
+    <!-- Ligação ao ficheiro CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Adivinha o Número!</h1>
+
+        <p class="instrucoes">
+            O computador escolheu um número entre 1 e 20.
+            Consegues descobri-lo?
+        </p>
+
+        <!-- Campo onde o jogador escreve a sua resposta -->
+        <input type="number" id="palpite"
+               min="1" max="20"
+               placeholder="Escreve um número">
+
+        <!-- Botão para confirmar a resposta -->
+        <button id="botaoAdivinhar" onclick="verificarNumero()">
+            Adivinhar
+        </button>
+
+        <!-- Mensagens apresentadas ao jogador -->
+        <p id="mensagem">Tens 5 tentativas. Boa sorte!</p>
+
+        <p id="tentativas">Tentativas: 0 / 5</p>
+
+        <!-- Botão para iniciar uma nova partida -->
+        <button id="botaoReiniciar" onclick="reiniciarJogo()">
+            Jogar novamente
+        </button>
+
+    </div>
+
+    <!-- Ligação ao ficheiro JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
